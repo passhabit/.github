@@ -15,9 +15,9 @@ Most people know the feeling these exams give you. You read the whole book, you 
 - **See the source** under each answer, such as the statute, the federal rule or the exam outline
 - **Go back to what you missed,** with your old mistakes mixed in until they stick
 
-States differ more than you'd expect. Our insurance practice covers 18 of them, and each one has its own outline and its own laws.
+States differ more than you'd expect. Our insurance practice covers 20 of them, and each one has its own outline and its own laws.
 
-## <img src="img/files.svg" width="26" alt=""> Two Small Tools, Free to Use
+## <img src="img/files.svg" width="26" alt=""> Free to Use
 
 ### <img src="img/odds.svg" width="22" alt=""> [Pass Odds](https://github.com/passhabit/pass-odds)
 
@@ -28,6 +28,10 @@ Type in your practice score and the exam's passing mark. It tells you the chance
 For teachers, trainers and anyone who writes tests. Paste in a multiple-choice quiz and it points out where the quiz gives its own answers away: the right answer is always the longest, B is right seven times in ten, or two questions ask the same thing.
 
 Both run in your browser and send nothing anywhere.
+
+### <img src="img/source.svg" width="22" alt=""> [Retake Rules](https://github.com/passhabit/retake-rules)
+
+How soon you can test again after failing a licensing exam, how many tries you get, and what happens when you run out. It's a small table with the official source on every row, for anyone who teaches, hires or writes about these jobs.
 
 ## <img src="img/target.svg" width="26" alt=""> What the Math Says
 
@@ -46,7 +50,7 @@ These are for a 150-question exam that needs 70% to pass, after 200 fresh practi
 | See what practice for one exam looks like | [CDL Class A](https://passhabit.com/exams/cdl-class-a/) |
 | Compare real estate exams between states | [Real Estate Exams by State](https://passhabit.com/real-estate-exams-by-state/) |
 | Check CDL rules in nine large states | [CDL Rules by State](https://passhabit.com/cdl-by-state/) |
-| Find out which laws and exams just changed | [Rule Changes](https://passhabit.com/rule-changes/) |
+| Plan a second try after a miss | [Second Try](https://passhabit.com/second-try/) |
 | See how a question gets checked before you see it | [How We Check Questions](https://passhabit.com/how-we-check-questions/) |
 
 ## <img src="img/source.svg" width="26" alt=""> Where the Facts Come From
